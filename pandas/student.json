@@ -1,0 +1,23 @@
+[
+    {
+        "ID": 101,
+        "Name": "Rahul",
+        "Age": 22,
+        "City": "Surat",
+        "Marks": 80
+    },
+    {
+        "ID": 102,
+        "Name": "Priya",
+        "Age": 21,
+        "City": "Mumbai",
+        "Marks": 90
+    },
+    {
+        "ID": 103,
+        "Name": "Amit",
+        "Age": 23,
+        "City": "Delhi",
+        "Marks": 75
+    }
+]
