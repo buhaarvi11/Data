@@ -1,23 +1,90 @@
 [
     {
-        "ID": 101,
-        "Name": "Rahul",
-        "Age": 22,
-        "City": "Surat",
-        "Marks": 80
+        "ID":101,
+        "Name":"Rahul",
+        "Age":22,
+        "City":"Surat",
+        "Math":80,
+        "Science":90,
+        "English":70,
+        "Average":80.0,
+        "Total":240
     },
     {
-        "ID": 102,
-        "Name": "Priya",
-        "Age": 21,
-        "City": "Mumbai",
-        "Marks": 90
+        "ID":102,
+        "Name":"Priya",
+        "Age":21,
+        "City":"Mumbai",
+        "Math":60,
+        "Science":75,
+        "English":85,
+        "Average":73.3333333333,
+        "Total":220
     },
     {
-        "ID": 103,
-        "Name": "Amit",
-        "Age": 23,
-        "City": "Delhi",
-        "Marks": 75
+        "ID":103,
+        "Name":"Amit",
+        "Age":23,
+        "City":"Delhi",
+        "Math":90,
+        "Science":95,
+        "English":80,
+        "Average":88.3333333333,
+        "Total":265
+    },
+    {
+        "ID":104,
+        "Name":"Neha",
+        "Age":22,
+        "City":"Pune",
+        "Math":55,
+        "Science":65,
+        "English":70,
+        "Average":63.3333333333,
+        "Total":190
+    },
+    {
+        "ID":105,
+        "Name":"Karan",
+        "Age":24,
+        "City":"Surat",
+        "Math":85,
+        "Science":80,
+        "English":95,
+        "Average":86.6666666667,
+        "Total":260
+    },
+    {
+        "ID":106,
+        "Name":"Anjali",
+        "Age":21,
+        "City":"Ahmedabad",
+        "Math":95,
+        "Science":90,
+        "English":92,
+        "Average":92.3333333333,
+        "Total":277
+    },
+    {
+        "ID":107,
+        "Name":"Vikas",
+        "Age":23,
+        "City":"Jaipur",
+        "Math":45,
+        "Science":55,
+        "English":60,
+        "Average":53.3333333333,
+        "Total":160
+    },
+    {
+        "ID":108,
+        "Name":"Pooja",
+        "Age":22,
+        "City":"Surat",
+        "Math":70,
+        "Science":85,
+        "English":90,
+        "Average":81.6666666667,
+        "Total":245
     }
 ]
